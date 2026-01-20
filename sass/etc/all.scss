@@ -1,0 +1,45 @@
+.item-boxer {
+    display: table;
+    //width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .item-boxer .box-row {
+    display: table-row;
+    border-collapse: collapse;
+  }
+  
+  .item-boxer .center {
+    text-align: center;
+  }
+  
+  .item-boxer .right {
+    text-align: right;
+  }
+  
+  .item-boxer .box {
+    display: table-cell;
+    //text-align: left;
+    padding: 0px 2px 0px 2px;
+    //display: inline-block;
+    //white-space: nowrap;
+    vertical-align: middle;
+  }
+  
+  .item-boxer .ab {
+    border: 1px solid #ddd;
+  }
+  
+  .item-boxer .rb {
+    border-right: 1px solid #ddd;
+  }
+  
+  .item-boxer .lb {
+    border-left: 1px solid #ddd;
+  }
+  
+  .item-boxer .nb {
+    //width: 8%;
+    //min-width: 80px;
+    border: none;
+  }
